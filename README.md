@@ -1,6 +1,6 @@
 <div align="center">
   <img src="docs/assets/logo.svg" alt="The Friends And Demos We Made Along The Way logo" width="96" />
-  <h1>🌊🐠 The Friends And Demos We Made Along TheWay</h1>
+  <h1>🌊🐠 The Friends And Demos We Made Along The Way</h1>
   <p><strong><em>"Fish are friends. Not food."</em> - Some wise fish, probably 🐟✨</strong></p>
 </div>
 
