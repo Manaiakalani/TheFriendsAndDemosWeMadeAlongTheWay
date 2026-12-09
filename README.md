@@ -1,5 +1,7 @@
-# 🌊🐠 The Friends And Demos We Made Along TheWay
-*"Fish are friends. Not food."* - Some wise fish, probably 🐟✨
+<div align="center">
+  <h1>🌊🐠 The Friends And Demos We Made Along TheWay</h1>
+  <p><strong><em>"Fish are friends. Not food."</em> - Some wise fish, probably 🐟✨</strong></p>
+</div>
 
 Welcome, traveler of code!  
 This repo is basically the scrapbook of side quests, late-night coding sprints, and projects that somehow survived the caffeine storms. Think of it as a mixtape of demos, experiments, and “wow, that actually worked” moments.
